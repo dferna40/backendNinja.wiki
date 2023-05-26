@@ -1,1 +1,0 @@
-Bienvenidos al curso donde se aprenderá Spring Framework 4.3 desde cero: Spring Boot + Rest + MVC + Security + Data JPA + Thymeleaf a medida que se vaya avanzando se irán implementando las siguientes secciones y añadiendo toda la información recopilada.
